@@ -1,0 +1,157 @@
+:root {
+    --primary-color: #292F36;
+    --secondary-color: #CDA274;
+    --text-color: #4D5053;
+}
+
+body {
+    font-family: 'Jost', sans-serif;
+    color: var(--text-color);
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'DM Serif Display', serif;
+    color: var(--primary-color);
+}
+
+/* Navigation */
+.navbar {
+    padding: 20px 0;
+    box-shadow: none;
+}
+
+.navbar-brand h4 {
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.nav-link {
+    color: var(--text-color) !important;
+    font-weight: 500;
+    padding: 0 20px !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: #F4F0EC;
+    padding: 120px 0 80px;
+    position: relative;
+}
+
+.hero-section h1 {
+    font-size: 65px;
+    line-height: 1.2;
+}
+
+.hero-image {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.btn-dark {
+    background-color: var(--primary-color) !important;
+    border-radius: 18px !important;
+    padding: 12px 30px !important;
+    text-transform: none !important;
+}
+
+/* Services Section */
+.services-section {
+    padding: 80px 0;
+}
+
+.card {
+    border: none;
+    background: #F4F0EC;
+    border-radius: 20px;
+    padding: 30px;
+    height: 100%;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    background: #FFFFFF;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card h5 {
+    margin-bottom: 20px;
+}
+
+.card-img-top {
+    border-radius: 15px;
+    margin: -30px -30px 20px -30px;
+    width: calc(100% + 60px);
+    max-height: 250px;
+    object-fit: cover;
+}
+
+.btn-flat {
+    color: var(--primary-color);
+    padding: 0;
+    text-transform: none;
+}
+
+.btn-flat:hover {
+    background: transparent;
+    color: var(--secondary-color);
+}
+
+/* Challenge Section */
+.challenge-section {
+    padding: 80px 0;
+}
+
+.contact-info {
+    margin: 30px 0;
+}
+
+.contact-info h4 {
+    margin: 0;
+    color: var(--primary-color);
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    background-color: #F4F0EC;
+    padding: 80px 0;
+}
+
+.testimonial-card {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 30px;
+    height: 100%;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-info img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.user-info h6 {
+    margin: 0;
+    color: var(--primary-color);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 45px;
+    }
+    
+    .navbar {
+        padding: 10px 0;
+    }
+    
+    .services-section .card {
+        margin-bottom: 20px;
+    }
+} 
